@@ -7,7 +7,7 @@ const productos = listaProductos.querySelectorAll(".producto");
         let visibles = 0;
         productos.forEach(function(producto) {
             if (producto.parentElement.style.display !== "none") {
-                visibles++;
+                visibles++; 
             }
         });
         if (contadorProductos) {
@@ -101,7 +101,8 @@ const nombresProductos = [
     "Odyssey Limoni Body Mist",
     "Odyssey Mega Body Spray",
     "Odyssey Tyrant Body Mist",
-    "Odyssey Wild One Body Mist"
+    "Odyssey Wild One Body Mist",
+    "Odyssey Kevin Jair Rodea"
 ];
 const selectorVenta = document.getElementById("productoVenta");
 if (selectorVenta) {

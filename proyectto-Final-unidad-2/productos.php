@@ -627,6 +627,14 @@
                 </div>
             </div>
 
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="producto">
+                    <img src="img/image65.webp" alt="Odyssey Kevin Jair Rodea">
+                    <h3>Kevin Jair Rodea</h3>
+                    <p>Body mist.</p>
+                    <button class="boton seleccionar-producto" data-producto="Odyssey Kevin Jair Rodea">Elegir producto</button>
+                </div>
+
         </div>
     </div>
 
